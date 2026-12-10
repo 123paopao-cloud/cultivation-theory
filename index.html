@@ -142,6 +142,14 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 .tl-h{font-family:var(--serif);font-size:19px;font-weight:700;margin-bottom:8px;letter-spacing:.03em}
 .tl-item p{font-size:14.5px;color:var(--ink-2);line-height:1.9;max-width:660px}
 
+/* 主流化案例配图 */
+.tl-split{display:grid;grid-template-columns:minmax(0,1fr) 352px;gap:40px;align-items:start}
+.tl-fig{margin:0}
+.tl-fig .ph{aspect-ratio:1034/768;border:1px solid var(--line-2)}
+.tl-fig figcaption{margin-top:14px;line-height:1.35}
+.case-en{display:block;font-family:var(--display);font-size:28px;color:var(--ink);letter-spacing:.01em}
+.case-en-cn{display:block;font-size:11.5px;color:var(--ink-3);letter-spacing:.18em;margin-top:7px}
+
 .twolevel{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
 .lv{border:1px solid var(--line);background:#FBF8F2;padding:26px 26px 24px}
 .lv-k{font-size:11px;letter-spacing:.2em;color:var(--red);margin-bottom:10px}
@@ -414,6 +422,7 @@ body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
   .wrap{padding:0 18px}
   .hero-in{padding:0 18px}
   .sec.bg-noise::before{background-size:320px auto}
+  .tl-split{grid-template-columns:1fr;gap:22px}
   .flip-inner{height:340px}
   .flip-face{padding:26px 24px}
 }
@@ -489,11 +498,17 @@ body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
         <p>早期研究集中于电视暴力内容对观众的影响。研究团队提出"电视世界的暴力指数"，用以衡量电视节目中暴力内容的程度，并对比观众认知与真实统计之间的落差。</p>
         <div class="cref"><b>参考</b> [1] Gerbner &amp; Gross（1976）</div>
       </div>
-      <div class="tl-item rv">
-        <div class="tl-year">1980s</div>
-        <div class="tl-h">（二）中期拓展与理论修正</div>
-        <p>研究范围从电视暴力、犯罪认知，扩展到政治取向、性别观念等更广泛的社会态度。这一时期提出两个关键概念：<em>主流化</em>——不同社会群体的受众在长期接触大众媒体后，逐渐形成共同的价值观与行为模式，社会趋于一致；<em>共鸣</em>——当受众的个人经历与价值观同电视呈现的内容相符合时，涵化效果显著增强。</p>
-        <div class="cref"><b>参考</b> [2] Gerbner, Gross, Morgan &amp; Signorielli（1980）</div>
+      <div class="tl-item rv tl-split">
+        <div class="tl-text">
+          <div class="tl-year">1980s</div>
+          <div class="tl-h">（二）中期拓展与理论修正</div>
+          <p>研究范围从电视暴力、犯罪认知，扩展到政治取向、性别观念等更广泛的社会态度。这一时期提出两个关键概念：<em>主流化</em>——不同社会群体的受众在长期接触大众媒体后，逐渐形成共同的价值观与行为模式，社会趋于一致；<em>共鸣</em>——当受众的个人经历与价值观同电视呈现的内容相符合时，涵化效果显著增强。</p>
+          <div class="cref"><b>参考</b> [2] Gerbner, Gross, Morgan &amp; Signorielli（1980）</div>
+        </div>
+        <figure class="tl-fig">
+          <div class="ph"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DZ0ebkCtKovIaOx4v41c6Zogn6g" alt="短视频博主穿红色围巾、手持红色中国新年元素，画面字幕为 Day 5 Being newly Chinese"></div>
+          <figcaption><span class="case-en">Becoming Chinese</span><span class="case-en-cn">确诊中国人</span></figcaption>
+        </figure>
       </div>
       <div class="tl-item rv">
         <div class="tl-year">两级涵化</div>
