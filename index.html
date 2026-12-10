@@ -306,6 +306,21 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 .thesis h4{font-family:var(--serif);font-size:19px;font-weight:700;margin-bottom:8px;line-height:1.6}
 .thesis p{font-size:14px;color:var(--ink-2);line-height:1.9}
 
+/* ---------- 板块背景：弱化纹理 ---------- */
+.sec.bg-noise,.sec.bg-wall{position:relative;isolation:isolate;background:var(--paper)}
+.sec.bg-noise::before,.sec.bg-wall::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 130px,#000 calc(100% - 130px),transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0,#000 130px,#000 calc(100% - 130px),transparent 100%);
+}
+.sec.bg-noise::before{
+  background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XTpobm20mozeMOxqHQ3cfLq4ngh") center top/460px auto repeat;
+}
+.sec.bg-wall::before{
+  background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RLXFbThJqoGfFUxGiWdcloevn4c") center 40%/cover no-repeat;
+}
+
+
 /* ---------- 参考文献 ---------- */
 .refs{padding:88px 0 96px}
 .reflist{margin-top:34px;column-count:2;column-gap:48px}
@@ -398,6 +413,7 @@ body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
   .nav-in{padding:0 18px}
   .wrap{padding:0 18px}
   .hero-in{padding:0 18px}
+  .sec.bg-noise::before{background-size:320px auto}
   .flip-inner{height:340px}
   .flip-face{padding:26px 24px}
 }
@@ -632,7 +648,7 @@ body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
 </section>
 
 <!-- ===== 03 争议 ===== -->
-<section class="sec" id="s3">
+<section class="sec bg-noise" id="s3">
   <div class="wrap">
     <div class="sec-head rv"><span class="sec-no">03</span><h2 class="sec-title">经典争议</h2></div>
     <p class="sec-sub">THE HIRSCH—GERBNER DEBATE</p>
@@ -692,7 +708,7 @@ body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
 </section>
 
 <!-- ===== 05 应用 ===== -->
-<section class="sec" id="s5">
+<section class="sec bg-wall" id="s5">
   <div class="wrap">
     <div class="sec-head rv"><span class="sec-no">05</span><h2 class="sec-title">应用场景</h2></div>
     <p class="sec-sub">WHERE THE THEORY WORKS</p>
