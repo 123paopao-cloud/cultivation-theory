@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>涵化理论 · 从电视到算法</title>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Playfair+Display:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{
   --paper:#F7F4EE;
@@ -315,6 +316,61 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 .ref .rn{font-family:var(--serif);color:var(--red);margin-right:8px}
 .foot{border-top:1px solid var(--line);padding:34px 0 46px;font-size:11.5px;color:var(--ink-3);letter-spacing:.1em;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
+/* ================= 字体系统：四层质地 ================= */
+/* 1 展示衬线 Playfair　2 阅读衬线 Noto Serif　3 说明无衬线 Noto Sans　4 标签等宽 JetBrains Mono */
+:root{
+  --display:"Playfair Display","Noto Serif SC","Songti SC",Songti,serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;
+}
+body{font-feature-settings:"palt" 1;text-rendering:optimizeLegibility}
+
+/* —— 阅读衬线：长段落换成宋体，节奏放缓 —— */
+.lead{
+  font-family:var(--serif);font-size:16.5px;line-height:2.1;letter-spacing:.015em;color:var(--ink-2);
+}
+.lead.drop::first-letter{
+  float:left;font-family:var(--serif);font-weight:700;font-size:56px;line-height:.94;
+  color:var(--red);margin:9px 14px 0 0;
+}
+.case p,.duo-txt p,.two-p .pd,.lk p,.app p,.side ol li,.lv p,.tl-item p,.debate-note,.ref{
+  font-family:var(--serif);letter-spacing:.012em;
+}
+.case p{font-size:15px;line-height:2.05}
+.tl-item p{font-size:14.5px;line-height:2}
+.app p{font-size:14px;line-height:1.95}
+.lk p{font-size:14px;line-height:1.95}
+.side ol li{font-size:14px;line-height:1.95}
+.ref{font-size:12.5px;line-height:1.9}
+.debate-note{font-size:13.5px;line-height:1.95}
+.hero-lead{font-weight:600;letter-spacing:.08em}
+
+/* —— 展示衬线：数字与年份成为版面的重音 —— */
+.sec-no{font-family:var(--display);font-weight:400;font-size:15px;letter-spacing:.2em}
+.evo-num{font-family:var(--display);font-weight:400;font-size:38px;letter-spacing:.02em}
+.tl-year{font-family:var(--display);font-weight:400;font-size:13px;letter-spacing:.14em}
+.thesis .n{font-family:var(--display);font-weight:400;font-size:46px;letter-spacing:.02em}
+.hero-present span{font-variant-numeric:tabular-nums}
+
+/* —— 等宽标签：英文眉标、编号、文献序号 —— */
+.sec-sub{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+  display:flex;align-items:center;gap:14px;
+}
+.sec-sub::before{content:"";width:26px;height:1px;background:var(--line-2);flex:none}
+.hero-en{font-family:var(--mono);font-size:12px;letter-spacing:.5em;font-weight:400}
+.lv-k,.side .who span,.app h4 span,.two-p .pt span{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;font-weight:400;
+}
+.ac .an{font-family:var(--mono);font-size:11px;letter-spacing:.2em;font-weight:400}
+.ref .rn{font-family:var(--mono);font-size:11.5px;letter-spacing:.02em}
+.chain-t{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em}
+
+/* —— 细节修饰 —— */
+.case .end{font-family:var(--serif);font-size:15px;line-height:2;border-left-width:3px;border-left-color:var(--red)}
+.nav-brand{letter-spacing:.22em}
+.feat h4,.mod .mh,.app h4,.lk .ln,.case h4{letter-spacing:.012em}
+.feat .fn,.case .ct{font-variant-numeric:tabular-nums}
+
 /* ---------- 动效 ---------- */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -389,7 +445,7 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 
     <div class="origin-grid">
       <div>
-        <p class="lead">涵化理论（Cultivation Theory），又称培养理论、教养理论，由美国学者乔治·格伯纳等人在 20 世纪 60 年代末提出。当时美国社会正处于动荡时期，电视等大众媒体迅速发展，电视节目中大量的暴力内容引起社会广泛担忧。格伯纳及其研究团队对电视内容进行系统分析，并通过长期实证研究，提出了这一理论。</p>
+        <p class="lead drop">涵化理论（Cultivation Theory），又称培养理论、教养理论，由美国学者乔治·格伯纳等人在 20 世纪 60 年代末提出。当时美国社会正处于动荡时期，电视等大众媒体迅速发展，电视节目中大量的暴力内容引起社会广泛担忧。格伯纳及其研究团队对电视内容进行系统分析，并通过长期实证研究，提出了这一理论。</p>
         <p class="lead">理论的核心命题可以用一条链条概括：受众长时间接触电视建构的符号现实，进而依据"电视里的世界"理解社会现实，于是过高估计暴力犯罪的发生率，产生恐惧与不信任。</p>
 
         <div class="chain">
