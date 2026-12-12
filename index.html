@@ -318,8 +318,8 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 .thesis p{font-size:14px;color:var(--ink-2);line-height:1.9}
 
 /* ---------- 板块背景：弱化纹理 ---------- */
-.sec.bg-noise,.sec.bg-wall{position:relative;isolation:isolate;background:var(--paper)}
-.sec.bg-noise::before,.sec.bg-wall::before{
+.sec.bg-noise,.sec.bg-wall,.sec.bg-tv{position:relative;isolation:isolate;background:var(--paper)}
+.sec.bg-noise::before,.sec.bg-wall::before,.sec.bg-tv::before{
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 130px,#000 calc(100% - 130px),transparent 100%);
   mask-image:linear-gradient(to bottom,transparent 0,#000 130px,#000 calc(100% - 130px),transparent 100%);
@@ -329,6 +329,9 @@ figcaption{font-size:12px;color:var(--ink-3);line-height:1.7;margin-top:10px;let
 }
 .sec.bg-wall::before{
   background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RLXFbThJqoGfFUxGiWdcloevn4c") center 40%/cover no-repeat;
+}
+.sec.bg-tv::before{
+  background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3ghboQ7gofwPPxrH1hcgGuQn3d") center 38%/cover no-repeat;
 }
 
 
@@ -480,7 +483,7 @@ body{font-family:var(--sans);font-feature-settings:"palt" 1;text-rendering:optim
 </header>
 
 <!-- ===== 01 脉络 ===== -->
-<section class="sec" id="s1">
+<section class="sec bg-tv" id="s1">
   <div class="wrap">
     <div class="sec-head rv"><span class="sec-no">01</span><h2 class="sec-title">理论提出与发展脉络</h2></div>
     <p class="sec-sub">ORIGINS &amp; EVOLUTION</p>
@@ -687,7 +690,7 @@ body{font-family:var(--sans);font-feature-settings:"palt" 1;text-rendering:optim
 
     <div class="debate rv">
       <div class="side">
-        <div class="who">Hirsch 的质疑<span>REANALYSIS</span></div>
+        <div class="who">赫希的质疑<span>REANALYSIS</span></div>
         <ol>
           <li><b>统计证据不足。</b>多变量同时控制后，电视观看量与"电视式回答"之间的线性关系可能消失。</li>
           <li><b>因果关系不明。</b>可能是恐惧感影响电视观看，而非电视观看造成恐惧感。</li>
@@ -704,7 +707,7 @@ body{font-family:var(--sans);font-feature-settings:"palt" 1;text-rendering:optim
       </div>
     </div>
     <p class="debate-note">这场争论没有真正的胜负：元分析在数十年后给出的结论是"效应量小，但稳定存在"。争的从来不是"有没有效果"，而是"这种效果该用什么方式被证明"。</p>
-    <div class="cref"><b>参考</b> [4] Hirsch（1980）；[5] Gerbner et al.（1981）；[6] Hermann, Morgan &amp; Shanahan（2021）；[7] Hermann, Morgan &amp; Shanahan（2023）</div>
+    <div class="cref"><b>参考</b> [4] 赫希（Hirsch，1980）；[5] Gerbner et al.（1981）；[6] Hermann, Morgan &amp; Shanahan（2021）；[7] Hermann, Morgan &amp; Shanahan（2023）</div>
   </div>
 </section>
 
